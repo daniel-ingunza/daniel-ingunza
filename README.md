@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Daniel Ingunza
 
-<!--
-**daniel-ingunza/daniel-ingunza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science and Mathematics student at Pace University with interests in software engineering, artificial intelligence, data analysis, and quantitative finance.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Computer Science and Mathematics student at Pace University
+- 4.0 GPA | Dean's List
+- Passionate about software development, mathematical problem-solving, and artificial intelligence
+- Aspiring Quantitative Analyst and Software Engineer
+- Bilingual in English and Spanish
+
+## Current Projects
+
+### TDG Church Mobile Application
+Developing a mobile application using Flutter, Dart, Java, and Firebase to improve digital engagement, communication, and access to church resources.
+
+### D.A.N.T.E. — Digital Autonomous Neural Technology Executive
+Developing a personalized AI assistant featuring local language models, persistent memory, voice interaction, macOS automation, live internet intelligence, and productivity integrations.
+
+## Technical Skills
+
+**Languages:** Java, Python, C, Dart, JavaScript
+
+**Technologies:** Flutter, Firebase, Git, GitHub, Node.js, Ollama
+
+**Interests:** Artificial Intelligence, Machine Learning, Data Structures & Algorithms, Quantitative Finance, Full-Stack Development
+
+## Connect With Me
+
+Open to software engineering, data analytics, artificial intelligence, and quantitative finance internship opportunities.
